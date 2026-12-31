@@ -1,0 +1,33 @@
+{
+  "name": "supertt-doc-translate-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for SUPERTT Original-Format Document Translation (https://fanyi.supertt.icu/). Guest word-count & cost quote without login; layout-preserving translation for 12 formats and 16 target languages.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://fanyi.supertt.icu/mcp/",
+  "bin": {
+    "supertt-doc-translate-mcp": "bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "SKILL.md",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/cli.mjs",
+    "test": "node ./tests/smoke.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "document-translation",
+    "pdf-translate",
+    "docx-translate",
+    "supertt",
+    "fanyi"
+  ]
+}
